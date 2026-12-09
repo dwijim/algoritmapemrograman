@@ -10,6 +10,15 @@ Pembatas antar data adalah tanda ; (titik koma)
 -----------------------------------------------
 """
 
+import os
+
+def hapus_layar():
+    """Menghapus tampilan layar terminal."""
+    os.system("cls" if os.name == "nt" else "clear")
+
+
+hapus_layar()
+
 # Buka file data untuk dibaca
 berkas = open("ipk.dat", "r")
 
