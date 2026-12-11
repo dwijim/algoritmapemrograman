@@ -17,18 +17,25 @@ def hapus_layar():
     os.system("cls" if os.name == "nt" else "clear")
 
 
-hapus_layar()
+def main():
 
-# Buka file data untuk dibaca
-berkas = open("ipk.dat", "r")
+  hapus_layar()
 
-# Baca file baris demi baris
-for data_ipk in berkas:
-    # Hapus enter di akhir baris, lalu pisahkan berdasarkan titik koma
-    npm, nama, ipk = data_ipk.strip().split(";")
+  # Buka file data untuk dibaca
+  berkas = open("ipk.dat", "r")
 
-    # Tampilkan data
-    print(npm, nama, ipk)
+  # Baca file baris demi baris
+  for data_ipk in berkas:
+      # Hapus enter di akhir baris, lalu pisahkan berdasarkan titik koma
+      npm, nama, ipk = data_ipk.strip().split(";")
 
-# Tutup file setelah selesai dibaca
-berkas.close()
+      # Tampilkan data
+      print(npm, nama, ipk)
+
+  # Tutup file setelah selesai dibaca
+  berkas.close()
+
+
+if __name__ == "__main__":
+    main()
+
